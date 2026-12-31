@@ -267,6 +267,54 @@ body:has(#rail:checked) aside .navl{height:48px;margin:0 0 8px;padding:0}
   body:has(#n-dash:checked) aside label[for='n-dash'] svg,body:has(#n-pos:checked) aside label[for='n-pos'] svg,body:has(#n-neg:checked) aside label[for='n-neg'] svg,body:has(#n-cam:checked) aside label[for='n-cam'] svg{background:var(--an)!important;color:#fff!important;border-color:var(--an)!important}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* ===== Responsif HP ===== */
+html,body{max-width:100%;overflow-x:hidden}
+@media (max-width:900px){
+  .shell{flex-direction:column}
+  aside,body:has(#rail:checked) aside{position:sticky!important;top:0!important;z-index:29;flex:0 0 auto!important;width:100%!important;height:auto!important;align-self:stretch;border-right:0;border-bottom:1px solid var(--line);padding:10px 12px!important;overflow-x:auto;overflow-y:hidden;display:flex;flex-direction:row;align-items:center;gap:6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  aside::-webkit-scrollbar{display:none}
+  aside .lbl{display:none!important}
+  aside .navl,body:has(#rail:checked) aside .navl{display:inline-flex;align-items:center;gap:7px;flex:0 0 auto;height:40px!important;width:auto!important;margin:0!important;padding:0 14px!important;border-radius:999px!important;background:#F2F7FC!important;justify-content:flex-start!important;color:var(--navy)!important}
+  aside .navl .tx,body:has(#rail:checked) aside .navl .tx{position:static!important;opacity:1!important;visibility:visible!important;transform:none!important;display:inline!important;font-size:12.5px;white-space:nowrap}
+  aside .navl .cnt,body:has(#rail:checked) aside .navl .cnt{display:inline-block!important;font-size:10px;margin-left:2px;padding:1px 7px;background:#fff;color:var(--mut);border-radius:999px}
+  body:has(#n-dash:checked) aside label[for='n-dash'] .cnt,body:has(#n-pos:checked) aside label[for='n-pos'] .cnt,body:has(#n-neg:checked) aside label[for='n-neg'] .cnt,body:has(#n-cam:checked) aside label[for='n-cam'] .cnt{background:rgba(255,255,255,.2)!important;color:#fff!important}
+  body:has(#n-dash:checked) aside label[for='n-dash'],body:has(#n-pos:checked) aside label[for='n-pos'],body:has(#n-neg:checked) aside label[for='n-neg'],body:has(#n-cam:checked) aside label[for='n-cam']{background:var(--an)!important;color:#fff!important;box-shadow:0 2px 8px rgba(19,94,164,.25)}
+  body:has(#n-dash:checked) aside label[for='n-dash'] svg,body:has(#n-pos:checked) aside label[for='n-pos'] svg,body:has(#n-neg:checked) aside label[for='n-neg'] svg,body:has(#n-cam:checked) aside label[for='n-cam'] svg{color:#fff!important}
+  aside .navl svg,body:has(#rail:checked) aside .navl svg{width:16px!important;height:16px!important;padding:0!important;border:0!important;background:none!important;margin:0!important}
+  aside .icchip,body:has(#rail:checked) aside .icchip{width:auto!important;height:auto!important;background:none!important;border:0!important}
+  main{width:100%;min-width:0}
+  .main-in,body:has(#rail:checked) main .main-in{max-width:100%!important;padding:14px 14px 52px}
+}
+@media (max-width:600px){
+  .topbar{padding:10px 14px;gap:10px}
+  .tt{font-size:13px}.tt small{font-size:10.5px}
+  .hamb{width:34px;height:34px}
+  .hero{padding:18px 16px}
+  .hero h1{font-size:19px}
+  .hero p{font-size:12.5px}
+  .totalcard{grid-template-columns:1fr;gap:10px;padding:16px}
+  .tc-chart{flex-direction:row;justify-content:flex-start;gap:10px}
+  .tc-chart svg{width:64px;height:64px}
+  .tc-cap{text-align:left;letter-spacing:.5px}
+  .tc-head b{font-size:16px}
+  .tc-rows{margin-top:8px}
+  .dbar{flex-wrap:wrap;gap:6px}
+  .dbr-l{width:100%;flex:0 0 100%}
+  .dbar b{min-width:auto}
+  .dflow{padding:16px}
+  .dflow h4{font-size:13px}
+  .frow{flex-wrap:wrap;gap:6px}
+  .frow-l{flex:1 0 100%}
+  .fstack{flex:1 0 100%}
+  .sheetcard{grid-template-columns:56px minmax(0,1fr);padding:14px;column-gap:10px}
+  .sc-chart svg{width:56px;height:56px}
+  .sc-t{font-size:14.5px}
+  .sheetcard .jgo{margin-left:0}
+  .plist{grid-template-columns:1fr}
+  .jgrid{grid-template-columns:1fr!important}
+  .jcard{padding:14px}
+}
+
 /* ============ FINAL OVERRIDE POPUP (menang semua rule modal lama) ============ */
 .dcard{max-width:620px!important}
 .dhead{background:var(--navy)!important;border-bottom:none!important;padding:18px 22px 16px!important;border-radius:1rem 1rem 0 0!important;color:#fff!important}
